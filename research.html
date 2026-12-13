@@ -14,23 +14,58 @@
 .journey.live>div{opacity:0;transform:translateY(44px) scale(.97);filter:blur(8px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.8,.2,1),filter .7s ease}
 .journey.live>div.seen{opacity:1;transform:none;filter:none}
 @media(min-width:821px){.pin{position:sticky;top:96px}.pin .ph{max-width:max(260px,calc((100vh - 300px) * .8))}}
+</style><style>
+a.home{display:inline-block;line-height:0;padding:0!important;background:none!important;color:inherit!important}
+nav a.home{margin:0 2px}
+.hx a.home{display:block;width:190px;margin-bottom:22px}.hx a.home .logo{width:190px;margin:0}
+@media(max-width:820px){
+nav{padding:10px 8px}nav div{flex-wrap:nowrap;gap:0;padding:5px 6px}nav b{padding:6px 7px}nav a:not(b){padding:6px 10px;font-size:14px}
+header.hero,header.hx,section,footer{text-align:center}
+h1,h2,h3,h4,.lead,.sub{text-wrap:balance}h4,p,.lead{overflow-wrap:break-word;min-width:0}
+.hero .wrap,.split{grid-template-columns:minmax(0,1fr)}
+.lead,.sub,.tile p{margin-left:auto;margin-right:auto}
+.btns{justify-content:center}
+.hero .ph,.split .ph{width:100%;max-width:340px;margin-left:auto;margin-right:auto}
+.hx a.home{margin-left:auto;margin-right:auto}
+.tile{align-items:center;text-align:center;padding:28px 22px}
+.tile:not(.img){justify-content:center}.tile.tall:not(.img){min-height:280px}
+footer .wrap{flex-direction:column;align-items:center}
+.item,.socials a{text-align:center}
+}
+@media(max-width:360px){nav a:not(b){padding:6px 6px;font-size:13px}nav b .logo{height:16px}}
+</style><style>
+.list.journey>.item::before{box-sizing:border-box;width:16px;height:16px;left:-32px;top:26px}
+.list.journey>.item::after{content:"";position:absolute;left:-15px;top:27px;border:7px solid transparent;border-left:0;border-right:9px solid #f0b323}
+.list.journey.right{padding-left:0;padding-right:30px}
+.list.journey.right::before,.list.journey.right>.fill{left:auto;right:6px}
+.list.journey.right>.bead{left:auto;right:1px}
+.list.journey.right>.item::before{left:auto;right:-32px}
+.list.journey.right>.item::after{left:auto;right:-15px;border:7px solid transparent;border-right:0;border-left:9px solid #f0b323}
+.journey>.bead{transition:transform .55s cubic-bezier(.3,1.35,.5,1)}
+.journey>.fill{transition:height .55s cubic-bezier(.3,1,.5,1)}
+@media(max-width:820px){
+.tl.journey>div{margin:0 0 22px 22px;padding:20px 18px;background:var(--card);border:1px solid var(--line);border-radius:24px;text-align:center}
+.tl.journey>div::before{left:-30px;top:22px}
+.tl.journey>div::after{content:"";position:absolute;left:-15px;top:21px;border:7px solid transparent;border-left:0;border-right:9px solid #f0b323}
+}
 </style></head><body>
-<nav><div><b><span class="logo" role="img" aria-label="BRT logo"></span></b><a href="index.html">Home</a><a href="about.html">About</a><a href="research.html" class=on>Research</a><a href="contact.html">Contact</a></div></nav>
+<nav><div><b><a class="home" href="index.html" aria-label="BRT, go to home page"><span class="logo" role="img" aria-label="BRT logo"></span></a></b><a href="index.html">Home</a><a href="about.html">About</a><a href="research.html" class=on>Research</a><a href="contact.html">Contact</a></div></nav>
 <header class="hero"><div class="mesh"><i></i><i></i><i></i><i></i></div><div class="wrap"><div><p class="sa">अनुसन्धानम्</p><h1>Re<span>search</span></h1>
 <p class="lead">Advaita Vedānta, Śāṅkara Bhāṣya and its sub-commentaries, upāsanā, and Śaktiviśiṣṭādvaita.</p></div><div class="ph"><img src="https://cdn.jsdelivr.net/gh/Bhojaraja-T/BRT@main/images/site/podium-shakti-3.jpg" alt="Bhojaraja T presenting research"></div></div></header>
 <section><div class="wrap"><h2>Publications.</h2><p class="sub">Peer-reviewed journals, mostly in Sanskrit.</p><div class="list">
 <div class="item"><h4 class="sa">अविद्यास्वरूपविमर्शः</h4><p>Nisshreyasi, Central Sanskrit University · ISSN 2582-2608</p><span class="tag">Journal</span></div><div class="item"><h4 class="sa">उपासकस्य उत्क्रान्तिः</h4><p>Sharada, Central Sanskrit University · ISSN 2320-740X</p><span class="tag">Journal</span></div><div class="item"><h4 class="sa">शक्तिस्तुतिः</h4><p>Co-authored with Prof. Satheesha K. S. · LBS, Delhi</p><span class="tag">Journal</span></div><div class="item"><h4 class="sa">धर्मनैयत्यम्</h4><p>Śrutiśōbhā, Veda Vijnana Shodha Samsthanam · ISSN 2348-1102</p><span class="tag">Journal</span></div><div class="item"><h4 class="sa">विद्यासहितस्य साधकस्य उत्क्रान्तिक्रमविचारः</h4><p>Nisshreyasi, Central Sanskrit University · ISSN 2582-2608</p><span class="tag">Journal</span></div><div class="item"><h4 class="sa">अद्वैतागममानम्</h4><p>Śrutiśōbhā, Veda Vijnana Shodha Samsthanam · ISSN 2348-1102</p><span class="tag">Journal</span></div><div class="item"><h4 class="sa">उपनिषदुपासनासु विद्यैक्यम्</h4><p>Nibandhamaala, Veda Vijnana Shodha Samsthanam · ISSN 2277-2359</p><span class="tag">Journal</span></div>
 <div class="item"><h4 class="sa">भारतस्य प्रतिष्ठे द्वे संस्कृतं संस्कृतिस्तथा · प्रणवोपासना</h4><p>Further articles on the Gītā, the Upaniṣads and Sanskrit literature</p><span class="tag m">Articles</span></div></div></div></section>
 <section><div class="wrap split"><div><h2>Presentations.</h2><p class="sub">National and international.</p><div class="list journey"><div class="item"><h4 class="sa">Avikṛta Pariṇāma Vāda, in Siddhāntaśikhāmaṇi</h4><p>World Sanskrit Conference, Kathmandu</p><span class="tag s">2025</span></div><div class="item"><h4 class="sa">Research method in Śāṅkarabhāṣya</h4><p>Chinmaya International Foundation Shodha Sansthan, Kerala</p><span class="tag s">2025</span></div><div class="item"><h4 class="sa">Śaktiviśiṣṭādvaita</h4><p>National Sanskrit University, Tirupati</p><span class="tag s">2025</span></div><div class="item"><h4 class="sa">Subodhinī and the sublimation of the mind</h4><p>All India Oriental Conference, Udupi</p><span class="tag s">2024</span></div><div class="item"><h4 class="sa">Aikavidyam</h4><p>Śāstra Sadas, Govt. Sanskrit College, Tripunithura</p><span class="tag s">2024</span></div><div class="item"><h4 class="sa">Paper for the Adi Shankaracharya Art Gallery</h4><p>Ekatmadhama, Madhya Pradesh</p><span class="tag s">2023</span></div><div class="item"><h4 class="sa">Māṇḍūkya Upaniṣad</h4><p>National seminar, online</p><span class="tag s">2023</span></div><div class="item"><h4 class="sa">Yoga-darśana in the Bhagavad Gītā</h4><p>Gita Tattvadarshana, CSU Devprayag</p><span class="tag s">2022</span></div><div class="item"><h4 class="sa">Ethical implications of globalization on education policy</h4><p>Jain University, Bengaluru</p><span class="tag s">2022</span></div></div></div>
-<div><h2>Workshops.</h2><p class="sub">Teaching and coordinating.</p><div class="list journey"><div class="item"><h4 class="sa">Resource person, six-day FDP on ITEP curriculum lesson planning</h4><p>Central Sanskrit University, Guruvayoor</p><span class="tag p">2026</span></div><div class="item"><h4 class="sa">Resource person, Winter School on Indian research methodology</h4><p>Karnataka Sanskrit University</p><span class="tag p">2025</span></div><div class="item"><h4 class="sa">Coordinator, International Seminar on Śaktiviśiṣṭādvaita</h4><p>National Sanskrit University, Tirupati</p><span class="tag p">2025</span></div><div class="item"><h4 class="sa">Guide and lecturer, Laghuvāsudevamananam and Ātmabodha workshops</h4><p>Veda Vijnana Gurukulam and Aham Brahmaasmi Foundation</p><span class="tag p">2024</span></div><div class="item"><h4 class="sa">Coordinator, six-month Mānameyodaya workshop</h4><p>Veda Vijnana Shodha Samsthanam</p><span class="tag p">2023</span></div><div class="item"><h4 class="sa">Coordinator, six-month Bhāmatī workshop</h4><p>Veda Vijnana Shodha Samsthanam</p><span class="tag p">2022</span></div></div></div></div></section>
-<footer><div class="wrap"><span class="logo" role="img" aria-label="BRT"></span><span>© <script>document.write(new Date().getFullYear())</script> Bhojaraja T · brtdhara.sanskrit.dev</span><span class="sa">सत्यं ज्ञानमनन्तं ब्रह्म</span></div></footer><script>
+<div><h2>Workshops.</h2><p class="sub">Teaching and coordinating.</p><div class="list journey right"><div class="item"><h4 class="sa">Resource person, six-day FDP on ITEP curriculum lesson planning</h4><p>Central Sanskrit University, Guruvayoor</p><span class="tag p">2026</span></div><div class="item"><h4 class="sa">Resource person, Winter School on Indian research methodology</h4><p>Karnataka Sanskrit University</p><span class="tag p">2025</span></div><div class="item"><h4 class="sa">Coordinator, International Seminar on Śaktiviśiṣṭādvaita</h4><p>National Sanskrit University, Tirupati</p><span class="tag p">2025</span></div><div class="item"><h4 class="sa">Guide and lecturer, Laghuvāsudevamananam and Ātmabodha workshops</h4><p>Veda Vijnana Gurukulam and Aham Brahmaasmi Foundation</p><span class="tag p">2024</span></div><div class="item"><h4 class="sa">Coordinator, six-month Mānameyodaya workshop</h4><p>Veda Vijnana Shodha Samsthanam</p><span class="tag p">2023</span></div><div class="item"><h4 class="sa">Coordinator, six-month Bhāmatī workshop</h4><p>Veda Vijnana Shodha Samsthanam</p><span class="tag p">2022</span></div></div></div></div></section>
+<footer><div class="wrap"><a class="home" href="index.html" aria-label="BRT, go to home page"><span class="logo" role="img" aria-label="BRT"></span></a><span>© <script>document.write(new Date().getFullYear())</script> Bhojaraja T · brtdhara.sanskrit.dev</span><span class="sa">सत्यं ज्ञानमनन्तं ब्रह्म</span></div></footer><script>
 /* timeline: the line travels with the scroll and each entry appears as it is reached */
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
 const tracks=[...document.querySelectorAll('.journey')];
 tracks.forEach(t=>{t.insertAdjacentHTML('beforeend','<i class="fill"></i><i class="bead"></i>');t.classList.add('live')});
 const run=()=>{const end=scrollY+innerHeight>=document.documentElement.scrollHeight-4;
-tracks.forEach(t=>{const r=t.getBoundingClientRect(),p=end?r.height:Math.max(0,Math.min(r.height,innerHeight*.75-r.top));
-t.style.setProperty('--p',p+'px');
-t.querySelectorAll(':scope>div').forEach(d=>d.classList.toggle('seen',end||p>d.offsetTop+10))})};
+tracks.forEach(t=>{const line=innerHeight*.75-t.getBoundingClientRect().top;let p=0;
+t.querySelectorAll(':scope>div').forEach(d=>{const s=getComputedStyle(d,'::before'),c=d.offsetTop+d.clientTop+parseFloat(s.top)+parseFloat(s.height)/2,on=end||line>=c;
+d.classList.toggle('seen',on);if(on)p=c});
+t.style.setProperty('--p',p+'px')})};
 addEventListener('scroll',run,{passive:true});addEventListener('resize',run);addEventListener('load',run);run();}
 </script></body></html>
