@@ -22,19 +22,23 @@ dialog img{width:auto;height:auto;max-width:94vw;max-height:82vh;border-radius:1
 dialog p{color:#fff4dc;text-align:center;margin-top:12px;font-size:15px}
 dialog form{text-align:center;margin-top:10px}dialog form button{font:600 15px 'Plus Jakarta Sans',system-ui,sans-serif;padding:9px 22px;border:0;border-radius:99px;background:var(--grad);color:#17143f;cursor:pointer}
 @media(max-width:820px){.hx{padding:120px 0 48px;border-radius:0 0 32px 32px}.hx .wrap{grid-template-columns:1fr}.arch{max-width:320px}.gal{columns:2 140px;column-gap:10px}.gal figure{margin-bottom:10px;border-radius:16px}.gal figcaption{display:none}}
-</style></head><body><nav><div><b><span class="logo" role="img" aria-label="BRT logo"></span>Bhojaraja T</b><a href="index.html" class=on>Home</a><a href="about.html">About</a><a href="research.html">Research</a><a href="contact.html">Contact</a></div></nav><header class="hx"><div class="wrap"><div>
-<span class="logo" role="img" aria-label="BRT"></span><p class="sa">भोजराजः टी</p><h1>Bhojaraja <span>T</span></h1>
+</style><style>
+.orb{position:absolute;left:0;top:0;width:10px;height:10px;border-radius:50%;background:#fffbe8;box-shadow:0 0 8px 3px #ffd36b,0 0 22px 8px rgba(255,138,24,.6);pointer-events:none;animation:orbit 7s linear infinite;display:none}
+@keyframes orbit{from{offset-distance:0%}to{offset-distance:100%}}
+@media(prefers-reduced-motion:no-preference){.orb[style]{display:block}}
+</style></head><body><nav><div><b><span class="logo" role="img" aria-label="BRT logo"></span></b><a href="index.html" class=on>Home</a><a href="about.html">About</a><a href="research.html">Research</a><a href="contact.html">Contact</a></div></nav><header class="hx"><div class="wrap"><div>
+<span class="logo" role="img" aria-label="BRT"></span><h1>Bhojaraja <span>T</span></h1>
 <p class="lead"><b>Assistant Professor</b> at Amrita Vishwa Vidyapeetham. A scholar of Advaita Vedānta, trained for twelve years in the gurukula tradition, now bringing Indian Knowledge Systems into the classroom.</p>
 <div class="btns"><a class="btn" href="research.html">Explore research</a><a class="btn alt" href="#gallery">View gallery</a><a class="btn alt" href="contact.html">Get in touch</a></div></div>
-<div class="arch"><div><img src="https://cdn.jsdelivr.net/gh/Bhojaraja-T/BRT@main/images/site/portrait-tall.jpg" alt="Portrait of Bhojaraja T"></div></div></div>
+<div class="arch"><i class="orb" aria-hidden="true"></i><div><img src="https://cdn.jsdelivr.net/gh/Bhojaraja-T/BRT@main/images/site/portrait-tall.jpg" alt="Portrait of Bhojaraja T"></div></div></div>
 </header>
 <section><div class="wrap"><h2>Tradition, taught with joy.</h2><p class="sub">Gurukula depth, university rigour and a classroom that feels alive.</p>
 <div class="bento">
 <div class="tile g1 s2 tall"><div class="big">12</div><h3>years in the gurukula</h3><p>Krishna Yajurveda, Upaniṣads, Gītā, Brahmasūtra, Vyākaraṇa and Mīmāṃsā.</p></div>
-<a href="about.html" class="tile img s4 tall"><img src="https://cdn.jsdelivr.net/gh/Bhojaraja-T/BRT@main/images/site/podium-shakti.jpg" alt="Bhojaraja T presenting at a seminar"><h3>Rooted in the Guru–śiṣya paramparā</h3><p>Twelve years at Prabodhini Gurukulam and Veda Vijnana Gurukulam.</p></a>
+<a href="about.html" class="tile img s4 tall"><img src="https://cdn.jsdelivr.net/gh/Bhojaraja-T/BRT@main/Gallery/door.jpg" alt="Bhojaraja T" style="object-position:center 30%"><h3>Rooted in the Guru–śiṣya paramparā</h3><p>Twelve years at Prabodhini Gurukulam and Veda Vijnana Gurukulam.</p></a>
 <div class="tile g2 s2"><div class="big">90%</div><h3>M.A. Advaita Vedānta</h3><p>Gold medalist, Karnataka Sanskrit University.</p></div>
 <div class="tile g3 s2"><div class="big">JRF</div><h3>UGC-NET 2023</h3><p>Qualified in Sanskrit.</p></div>
-<a href="research.html" class="tile img s2"><img src="https://cdn.jsdelivr.net/gh/Bhojaraja-T/BRT@main/images/site/door.jpg" alt="Bhojaraja T smiling"><h3>7 journal papers</h3><p>And 9 national and international presentations.</p></a>
+<a href="research.html" class="tile img s2"><img src="https://cdn.jsdelivr.net/gh/Bhojaraja-T/BRT@main/Gallery/podium-pink.jpg" alt="Bhojaraja T at the podium" style="object-position:center 20%"><h3>7 journal papers</h3><p>And 9 national and international presentations.</p></a>
 <a href="research.html" class="tile g4 s3"><h3>Ph.D. research</h3><p>A special study of the Subodhinī, a commentary on Śaṅkara’s Brahmasūtra Bhāṣya, at National Sanskrit University, Tirupati.</p></a>
 <a href="about.html" class="tile img s3"><img src="https://cdn.jsdelivr.net/gh/Bhojaraja-T/BRT@main/images/site/felicitation.jpg" alt="Felicitated at the International Seminar"><h3>Coordinator, International Seminar on Śaktiviśiṣṭādvaita</h3><p>National Sanskrit University, Tirupati, March 2025.</p></a>
 </div></div></section>
@@ -46,4 +50,9 @@ dialog form{text-align:center;margin-top:10px}dialog form button{font:600 15px '
 const d=document.querySelector('dialog'),big=d.querySelector('img'),cap=d.querySelector('p');
 document.querySelectorAll('.gal button').forEach(b=>b.onclick=()=>{const i=b.firstElementChild;big.src=i.src;big.alt=cap.textContent=i.alt;d.showModal()});
 d.onclick=e=>{if(e.target===d)d.close()};
+</script><script>
+/* one light dot travelling along the door-shaped frame */
+const arch=document.querySelector('.arch'),orb=arch.querySelector('.orb');
+new ResizeObserver(()=>{const w=arch.offsetWidth,h=arch.offsetHeight,i=.75,r=w/2-i,b=40*Math.min(1,w/1998,h/1039)-i,R=w-i,B=h-i;
+orb.style.offsetPath=`path('M ${i} ${B-b} V ${i+r} A ${r} ${r} 0 0 1 ${R} ${i+r} V ${B-b} A ${b} ${b} 0 0 1 ${R-b} ${B} H ${i+b} A ${b} ${b} 0 0 1 ${i} ${B-b} Z')`}).observe(arch);
 </script></body></html>
