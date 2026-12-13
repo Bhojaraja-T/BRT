@@ -54,6 +54,11 @@ footer a.home{margin-bottom:12px;animation:halo 4s ease-in-out infinite;filter:d
 footer a.home .logo{width:min(440px,70vw);height:auto;background:linear-gradient(100deg,#ff7a18 20%,#f0b323 38%,#ffe9a8 50%,#f0b323 62%,#ff7a18 80%);background-size:250% 100%;animation:shine 5s linear infinite}
 @keyframes shine{from{background-position:100% 0}to{background-position:-66% 0}}
 @keyframes halo{50%{filter:drop-shadow(0 0 26px rgba(255,160,40,.65))}}
+</style><style>
+/* animated logo in the footer: white background melts into the page */
+.vlogo{display:block;width:min(680px,100%);mix-blend-mode:multiply}
+.vlogo video{display:block;width:100%;height:auto}
+@media(prefers-color-scheme:dark){.vlogo{mix-blend-mode:screen}}
 </style></head><body>
 <nav><div><b><a class="home" href="index.html" aria-label="BRT, go to home page"><span class="logo" role="img" aria-label="BRT logo"></span></a></b><a href="index.html">Home</a><a href="about.html">About</a><a href="research.html" class=on>Research</a><a href="contact.html">Contact</a></div></nav>
 <header class="hero"><div class="mesh"><i></i><i></i><i></i><i></i></div><div class="wrap"><div><p class="sa">अनुसन्धानम्</p><h1>Re<span>search</span></h1>
@@ -63,7 +68,7 @@ footer a.home .logo{width:min(440px,70vw);height:auto;background:linear-gradient
 <div class="item"><h4 class="sa">भारतस्य प्रतिष्ठे द्वे संस्कृतं संस्कृतिस्तथा · प्रणवोपासना</h4><p>Further articles on the Gītā, the Upaniṣads and Sanskrit literature</p><span class="tag m">Articles</span></div></div></div></section>
 <section><div class="wrap split"><div><h2>Presentations.</h2><p class="sub">National and international.</p><div class="list journey"><div class="item"><h4 class="sa">Avikṛta Pariṇāma Vāda, in Siddhāntaśikhāmaṇi</h4><p>World Sanskrit Conference, Kathmandu</p><span class="tag s">2025</span></div><div class="item"><h4 class="sa">Research method in Śāṅkarabhāṣya</h4><p>Chinmaya International Foundation Shodha Sansthan, Kerala</p><span class="tag s">2025</span></div><div class="item"><h4 class="sa">Śaktiviśiṣṭādvaita</h4><p>National Sanskrit University, Tirupati</p><span class="tag s">2025</span></div><div class="item"><h4 class="sa">Subodhinī and the sublimation of the mind</h4><p>All India Oriental Conference, Udupi</p><span class="tag s">2024</span></div><div class="item"><h4 class="sa">Aikavidyam</h4><p>Śāstra Sadas, Govt. Sanskrit College, Tripunithura</p><span class="tag s">2024</span></div><div class="item"><h4 class="sa">Paper for the Adi Shankaracharya Art Gallery</h4><p>Ekatmadhama, Madhya Pradesh</p><span class="tag s">2023</span></div><div class="item"><h4 class="sa">Māṇḍūkya Upaniṣad</h4><p>National seminar, online</p><span class="tag s">2023</span></div><div class="item"><h4 class="sa">Yoga-darśana in the Bhagavad Gītā</h4><p>Gita Tattvadarshana, CSU Devprayag</p><span class="tag s">2022</span></div><div class="item"><h4 class="sa">Ethical implications of globalization on education policy</h4><p>Jain University, Bengaluru</p><span class="tag s">2022</span></div></div></div>
 <div><h2>Workshops.</h2><p class="sub">Teaching and coordinating.</p><div class="list journey right"><div class="item"><h4 class="sa">Resource person, six-day FDP on ITEP curriculum lesson planning</h4><p>Central Sanskrit University, Guruvayoor</p><span class="tag p">2026</span></div><div class="item"><h4 class="sa">Resource person, Winter School on Indian research methodology</h4><p>Karnataka Sanskrit University</p><span class="tag p">2025</span></div><div class="item"><h4 class="sa">Coordinator, International Seminar on Śaktiviśiṣṭādvaita</h4><p>National Sanskrit University, Tirupati</p><span class="tag p">2025</span></div><div class="item"><h4 class="sa">Guide and lecturer, Laghuvāsudevamananam and Ātmabodha workshops</h4><p>Veda Vijnana Gurukulam and Aham Brahmaasmi Foundation</p><span class="tag p">2024</span></div><div class="item"><h4 class="sa">Coordinator, six-month Mānameyodaya workshop</h4><p>Veda Vijnana Shodha Samsthanam</p><span class="tag p">2023</span></div><div class="item"><h4 class="sa">Coordinator, six-month Bhāmatī workshop</h4><p>Veda Vijnana Shodha Samsthanam</p><span class="tag p">2022</span></div></div></div></div></section>
-<footer><div class="wrap"><a class="home" href="index.html" aria-label="BRT, go to home page"><span class="logo" role="img" aria-label="BRT"></span></a><span>© <script>document.write(new Date().getFullYear())</script> Bhojaraja T · brtdhara.sanskrit.dev</span><span class="sa">सत्यं ज्ञानमनन्तं ब्रह्म</span></div></footer><script>
+<footer><div class="wrap"><a class="vlogo" href="index.html" aria-label="BRT, go to home page"><video autoplay muted loop playsinline preload="auto" poster="https://cdn.jsdelivr.net/gh/Bhojaraja-T/BRT@main/images/brt-logo-gold-poster.jpg" width="1120" height="440"><source src="https://cdn.jsdelivr.net/gh/Bhojaraja-T/BRT@main/video/brt-logo-gold.mp4" type="video/mp4"></video></a><span>© <script>document.write(new Date().getFullYear())</script> Bhojaraja T · brtdhara.sanskrit.dev</span><span class="sa">सत्यं ज्ञानमनन्तं ब्रह्म</span></div></footer><script>
 /* timeline: the line travels with the scroll and each entry appears as it is reached */
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
 const tracks=[...document.querySelectorAll('.journey')];
@@ -74,4 +79,11 @@ t.querySelectorAll(':scope>div').forEach(d=>{const s=getComputedStyle(d,'::befor
 d.classList.toggle('seen',on);if(on)p=c});
 t.style.setProperty('--p',p+'px')})};
 addEventListener('scroll',run,{passive:true});addEventListener('resize',run);addEventListener('load',run);run();}
+</script><script>
+/* keep the logo video playing, including after returning to the tab */
+(()=>{const v=document.querySelector('.vlogo video'),go=()=>{v.muted=true;v.play().catch(()=>{})};
+const m=matchMedia('(prefers-color-scheme: dark)'),theme=()=>{const n=m.matches?'gold-dark':'gold';
+if(!v.querySelector('source').src.endsWith('brt-logo-'+n+'.mp4')){v.poster='https://cdn.jsdelivr.net/gh/Bhojaraja-T/BRT@main/images/brt-logo-'+n+'-poster.jpg';v.querySelector('source').src='https://cdn.jsdelivr.net/gh/Bhojaraja-T/BRT@main/video/brt-logo-'+n+'.mp4';v.load()}go()};
+m.addEventListener('change',theme);theme();
+addEventListener('pageshow',go);document.addEventListener('visibilitychange',()=>document.hidden||go());addEventListener('touchstart',go,{once:true,passive:true})})();
 </script></body></html>
