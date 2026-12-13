@@ -48,6 +48,12 @@ footer .wrap{flex-direction:column;align-items:center}
 .tl.journey>div::before{left:-30px;top:22px}
 .tl.journey>div::after{content:"";position:absolute;left:-15px;top:21px;border:7px solid transparent;border-left:0;border-right:9px solid #f0b323}
 }
+</style><style>
+footer{padding:60px 0 64px}footer .wrap{flex-direction:column;align-items:center;text-align:center;gap:14px}
+footer a.home{margin-bottom:12px;animation:halo 4s ease-in-out infinite;filter:drop-shadow(0 0 10px rgba(255,138,24,.3))}
+footer a.home .logo{width:min(440px,70vw);height:auto;background:linear-gradient(100deg,#ff7a18 20%,#f0b323 38%,#ffe9a8 50%,#f0b323 62%,#ff7a18 80%);background-size:250% 100%;animation:shine 5s linear infinite}
+@keyframes shine{from{background-position:100% 0}to{background-position:-66% 0}}
+@keyframes halo{50%{filter:drop-shadow(0 0 26px rgba(255,160,40,.65))}}
 </style></head><body>
 <nav><div><b><a class="home" href="index.html" aria-label="BRT, go to home page"><span class="logo" role="img" aria-label="BRT logo"></span></a></b><a href="index.html">Home</a><a href="about.html" class=on>About</a><a href="research.html">Research</a><a href="contact.html">Contact</a></div></nav>
 <header class="hero"><div class="mesh"><i></i><i></i><i></i><i></i></div><div class="wrap"><div><p class="sa">परिचयः</p><h1>About <span>me</span></h1>
